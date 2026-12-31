@@ -1,0 +1,45 @@
+{
+  "name": "forma-studio",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "dev": "next dev --webpack -H 127.0.0.1",
+    "build": "next build --webpack",
+    "recover": "node --experimental-strip-types scripts/supervised.mts --recover",
+    "supervised": "node --experimental-strip-types scripts/supervised.mts",
+    "start": "next start -H 127.0.0.1",
+    "setup:reviewer": "node --experimental-strip-types scripts/setup-reviewer.mts",
+    "check:fal": "node --experimental-strip-types scripts/check-fal.mts",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.mts",
+    "test:e2e": "playwright test",
+    "start:hosted": "node --experimental-strip-types scripts/start-hosted.mts"
+  },
+  "dependencies": {
+    "@fal-ai/client": "1.11.0-alpha.4",
+    "@fontsource-variable/inter": "6.0.1",
+    "lucide-react": "0.468.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.12.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "postcss": "8.5.34",
+    "prettier": "3.8.1",
+    "tailwindcss": "3.4.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.71.2"
+  },
+  "type": "module"
+}
